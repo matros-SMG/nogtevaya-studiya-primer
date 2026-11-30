@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<script src="portfolio-guard.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hola Bella · Ногтевая студия</title>
+<meta name="description" content="Hola Bella на Большевистской, 35: маникюр, наращивание, коррекция и педикюр. Гости пишут про уют, приветливого мастера и покрытие, которое держится месяц и дольше. Запись в WhatsApp.">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%236d4c2f%27/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/tenor-sans-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root { --c-canvas: #f3e7e4; --c-surface: #fbf6f4; --c-ink: #2b292e; --c-ink-soft: #645b62; --c-accent: #34313a; --c-accent-ink: #f8f0ee; --c-accent-deep: #8c4b55; --f-display: "Tenor Sans", "Georgia", serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 0.72; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style>html:root { --c-canvas: #e5e1d9; --c-surface: #f4f1ea; --c-ink: #24272b; --c-ink-soft: #5b5d5f; --c-accent: #6d4c2f; --c-accent-ink: #f8f2e8; --c-accent-deep: #6d4c2f; --c-gold: #d2ac5c; }
+.s-demo-badge { margin-left: 10px; padding: 2px 8px; border: 1px solid var(--c-accent-deep); border-radius: 999px; font: 500 .7rem/1.4 var(--f-text); letter-spacing: .06em; text-transform: uppercase; color: var(--c-accent-deep); vertical-align: middle; }
+@media (max-width: 480px) { .s-bar__right .s-btn--sm { display: none; } }
+.s-hero__photo img, .s-photos img { box-shadow: 0 0 0 2px var(--c-gold); }
+.s-hero__photo img { object-position: center 55%; }
+.s-hero__bg img { object-position: center 55%; }
+.s-steps__item { border: 0; border-top: 4px solid var(--c-gold); }
+.s-widget__lead { margin: 0 0 14px; color: var(--c-ink-soft); }
+.s-widget .s-chip--static { cursor: default; }
+.s-widget__go { display: grid; gap: 10px; margin-top: 16px; }
+.s-job { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; margin-top: 18px; padding: 18px 24px; border: 1px solid var(--c-gold); border-radius: var(--r); color: inherit; text-decoration: none; }
+.s-job b { font: 400 1.25rem/1.3 var(--f-display); }
+.s-job span { color: var(--c-accent-deep); text-decoration: underline; text-underline-offset: 3px; }
+.s-widget__note { margin: 10px 0 0; font-size: .85rem; color: var(--c-ink-soft); }
+.s-photos { max-width: 960px; margin-inline: auto; row-gap: 20px; }
+@media (max-width: 640px) { .s-photos figure:first-child { grid-column: auto; } .s-photos figure:first-child img { aspect-ratio: 1 / 1; } }.s-zoomable { position: relative; cursor: zoom-in; }
+.s-zoom-ico { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / .88); color: #1c1a17; box-shadow: 0 2px 8px rgb(0 0 0 / .18); pointer-events: none; }
+.s-zoomable:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 3px; border-radius: var(--r); }
+.s-lb { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
+.s-lb::backdrop { background: rgb(14 11 10 / .96); }
+.s-lb__in { position: absolute; inset: 0; display: grid; place-items: center; padding: 8px 70px; box-sizing: border-box; }
+.s-lb__frame { position: relative; overflow: hidden; border-radius: 10px; max-width: 100%; max-height: calc(100dvh - 16px); cursor: zoom-in; line-height: 0; }
+.s-lb__img { display: block; max-width: 100%; max-height: calc(100dvh - 16px); object-fit: contain; transition: transform .25s ease; transform-origin: 50% 50%; }
+.s-lb__frame.is-zoom { cursor: zoom-out; }
+.s-lb__frame.is-zoom .s-lb__img { transform: scale(2.2); transition: transform .25s ease, transform-origin .05s linear; }
+.s-lb__cap { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 26px 14px 12px; background: linear-gradient(transparent, rgb(0 0 0 / .6)); color: #f3ece4; font-size: .95rem; line-height: 1.35; text-align: center; pointer-events: none; transition: opacity .2s; }
+.s-lb__cap small { display: block; opacity: .75; font-size: .78rem; }
+.s-lb__frame.is-zoom .s-lb__cap { opacity: 0; }
+.s-lb button { position: absolute; z-index: 2; border: 0; border-radius: 50%; width: 46px; height: 46px; background: rgb(255 255 255 / .16); color: #fff; font: 400 26px/1 var(--f-text); cursor: pointer; }
+.s-lb button:hover { background: rgb(255 255 255 / .3); }
+.s-lb__x { top: 12px; right: 12px; }
+.s-lb__prev { left: 12px; top: 50%; translate: 0 -50%; }
+.s-lb__next { right: 12px; top: 50%; translate: 0 -50%; }
+@media (max-width: 640px) { .s-lb__in { padding: 60px 0 70px; } .s-lb__frame { border-radius: 0; max-height: calc(100dvh - 130px); } .s-lb__img { max-height: calc(100dvh - 130px); } .s-lb__prev, .s-lb__next { top: auto; bottom: 12px; translate: none; } }
+.s-door { position: relative; }
+.s-door img { display: block; }
+.s-hero__photo.s-door img { aspect-ratio: 4 / 3; }
+.s-door .s-door__q { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 56px 22px 18px; border-radius: 0 0 var(--r) var(--r); background: linear-gradient(transparent, rgb(12 9 8 / .82) 45%); color: #fff; font: 400 clamp(1.1rem, 1.6vw, 1.35rem)/1.3 var(--f-display); text-wrap: balance; }
+.s-door__mark { display: block; font-size: 2.2em; line-height: .6; color: var(--c-gold); margin-bottom: 6px; }
+.s-door .s-door__q small { display: block; margin-top: 8px; font: 400 .82rem/1.4 var(--f-text); color: rgb(255 255 255 / .85); }
+.s-door__stars { color: #fc0; letter-spacing: .06em; }
+.s-door--mobile { display: none; margin: 0; }
+@media (max-width: 960px) { .s-door--mobile { display: block; } .s-door--mobile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 55%; border-radius: var(--r); box-shadow: 0 0 0 2px var(--c-gold); } }
+.s-hero .s-lead { color: var(--c-ink); }
+.s-hero .s-lead b { font-weight: 600; }
+.s-chip--row { gap: 12px; }
+.s-chip--row > span { flex: 1 1 auto; min-width: 0; }
+.s-chip--row > b { flex: none; }
+@media (max-width: 400px) { .s-widget { padding: 14px; } .s-chip--row { padding: 8px 10px; } }
+.s-rating a { color: inherit; text-decoration: none; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
+.s-rating u { text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.s-rating a:hover u { text-decoration-color: currentColor; }
+.s-rating__stars { color: #fc0; font-size: 1.05rem; letter-spacing: .06em; }
+.s-pick__in { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.s-pick__head h2 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); }
+.s-pick__lead { margin: 14px 0 24px; color: var(--c-ink-soft); max-width: 34em; }
+.s-pick__card { --ink: #2a2422; --soft: #6b625d; --line: #d4cbc2; --card: #ebe5de; background: var(--card); color: var(--ink); border-radius: var(--r); padding: clamp(18px, 3vw, 32px); box-shadow: 0 0 0 2px var(--c-gold), var(--shadow); }
+.s-pick__now { display: flex; justify-content: space-between; gap: 12px; margin: 0; font-size: .88rem; color: var(--soft); }
+.s-pick__now b { color: var(--ink); font-weight: 600; }
+.s-nails { display: flex; justify-content: center; align-items: flex-end; gap: clamp(8px, 2.4vw, 22px); min-height: 150px; margin: 24px 0 10px; }
+.s-nails svg { width: clamp(38px, 8vw, 58px); height: auto; overflow: visible; transform-origin: 50% 100%; transform: rotate(var(--rot, 0deg)); transition: transform 1.1s cubic-bezier(.2, .9, .25, 1.15); }
+.s-nails svg:nth-child(1) { --rot: -14deg; --x: 200%; }
+.s-nails svg:nth-child(2) { --rot: -7deg; --x: 100%; margin-bottom: 14px; }
+.s-nails svg:nth-child(3) { margin-bottom: 24px; }
+.s-nails svg:nth-child(4) { --rot: 7deg; --x: -100%; margin-bottom: 14px; }
+.s-nails svg:nth-child(5) { --rot: 14deg; --x: -200%; }
+.s-nails.pre svg { transform: translateX(var(--x, 0)) rotate(0deg) scale(.9); }
+.s-nails svg:hover { transition-duration: .35s; transform: rotate(var(--rot, 0deg)) translateY(-10px); }
+.s-nails .plate { transition: fill .35s ease; stroke: rgb(0 0 0 / .22); stroke-width: 1.2; }
+.s-nails .shine { pointer-events: none; }
+.s-swatches { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0 18px; }
+.s-swatch { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--card); box-shadow: 0 0 0 1px rgb(0 0 0 / .2); cursor: pointer; padding: 0; }
+.s-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--ink); }
+.s-shapes { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.s-shape { min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; font: 500 .95rem/1 var(--f-text); color: var(--ink); cursor: pointer; }
+.s-shape[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--card); }
+@media (max-width: 860px) { .s-pick__in { grid-template-columns: 1fr; } .s-pick__head .s-btn { display: none; } .s-pick__card::after { content: none; } }
+@media (max-width: 560px) { .s-swatches { gap: 7px; } .s-swatch { width: 32px; height: 32px; } .s-shapes { gap: 6px; } .s-shape { padding: 0 11px; font-size: .9rem; } }
+@media (max-width: 400px) { .s-swatches { gap: 4px; } .s-swatch { width: 26px; height: 26px; } .s-shapes { gap: 5px; } .s-shape { padding: 0 9px; font-size: .85rem; min-height: 38px; } }
+.s-pick__go-m { display: none; }
+@media (max-width: 860px) { .s-pick__go-m { display: flex; width: 100%; margin-top: 18px; } }
+</style>
+<style id="otzyvy-top-css">
+.s-ya-top { display: flex; justify-content: center; padding: 28px 20px 8px; }
+.s-ya-top__btn { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; padding: 16px 30px; border-radius: 999px; background: var(--c-surface); box-shadow: 0 0 0 1.5px var(--c-gold), 0 8px 24px rgb(0 0 0 / .08); color: var(--c-ink); text-decoration: none; font-weight: 600; font-size: 1.1rem; line-height: 1.3; text-align: center; transition: box-shadow .2s; }
+.s-ya-top__btn b { font-size: 1.6rem; line-height: 1; }
+.s-ya-top__stars { color: #f5b400; font-size: 1.35rem; letter-spacing: .06em; }
+.s-ya-top__btn u { text-underline-offset: 3px; }
+.s-ya-top__btn:hover { box-shadow: 0 0 0 2px var(--c-accent), 0 8px 24px rgb(0 0 0 / .12); }
+@media (max-width: 480px) { .s-ya-top { padding: 22px 16px 4px; } .s-ya-top__btn { width: 100%; padding: 14px 16px; font-size: 1rem; } }
+</style>
+<style id="otzyvy-yandex">
+.s-reviews__rating { gap: 6px 14px; }
+.s-reviews__num { font-size: 1.9rem; line-height: 1; }
+.s-reviews__stars { font-size: 1.25rem; }
+.s-reviews__stars::after { color: #f5b400; }
+.s-reviews__count { font-weight: 600; color: var(--c-ink); }
+.s-reviews__all { font-weight: 600; text-decoration-thickness: 1.5px; }
+.s-ya-more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 22px; }
+.s-ya-more .s-note { margin: 0; }
+.s-ya-more__btn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 14px 24px; border: 1.5px solid var(--c-ink); border-radius: 999px; color: var(--c-ink); text-decoration: none; font-weight: 600; line-height: 1.3; transition: background .2s, color .2s; }
+.s-ya-more__btn b { font-size: 1.15rem; }
+.s-ya-more__stars { color: #f5b400; letter-spacing: .06em; }
+.s-ya-more__btn:hover { background: var(--c-ink); color: var(--c-canvas); }
+@media (max-width: 480px) { .s-ya-more__btn { width: 100%; justify-content: center; text-align: center; padding: 14px 16px; } }
+</style>
+<style>[data-s-times] .s-chip span::first-letter { text-transform: uppercase; }</style>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hola Bella - ногтевая студия в Новосибирске">
+<meta property="og:description" content="Маникюр, наращивание, коррекция и педикюр у метро Речной вокзал. Работы, цены и запись на одной странице.">
+<meta property="og:url" content="https://matros-smg.github.io/nogtevaya-studiya-primer/">
+<meta property="og:image" content="https://matros-smg.github.io/nogtevaya-studiya-primer/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+</head>
+<body class="s-prod" id="top" data-wa="LPOQX4JGIE7ND1" data-tg="" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Hola Bella<span class="s-demo-badge">Демо</span></a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79231304943">+7 (923) 130-49-43</a>
+    <a class="s-btn s-btn--sm" href="#widget">Выбрать время</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Ногтевая студия · Новосибирск, Большевистская, 35</p>
+      <h1>Маникюр и наращивание у метро Речной вокзал</h1>
+      <p class="s-lead">Hola Bella на <b>Большевистской, 35</b>: маникюр, наращивание, коррекция и педикюр. Гости пишут про уют, приветливого мастера и покрытие, которое держится месяц и дольше. Запись в WhatsApp.</p>
+      <ul class="s-ticks"><li>Большевистская, 35, этаж 10, офис 1004</li><li>Метро Речной вокзал</li><li>Чай или кофе - по отзывам гостей</li></ul>
+      <p class="s-rating"><a href="https://yandex.ru/maps/org/hola_bella/37090735707/" target="_blank" rel="noopener"><span class="s-rating__stars" aria-hidden="true">★★★★★</span><b>4,3</b> на Яндекс.Картах · <u>8 отзывов</u></a></p>
+      <figure class="s-hero__photo s-door"><img class="" src="assets/hero.webp" alt="Зал студии Hola Bella: рабочие места с лампами, деревянные столы, белая кирпичная стена" loading="lazy" decoding="async"><figcaption class="s-door__q"><span class="s-door__mark" aria-hidden="true">«</span>Уже в третий раз пришла в этот салон, в салоне уютная обстановка, приветливый мастер, всегда предлагает чай или кофе.<small><span class="s-door__stars" aria-hidden="true">★★★★★</span> Олеся Я., 25 апреля 2026, отзыв на Яндекс.Картах</small></figcaption></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="утром,днём,вечером" data-message="Здравствуйте! Хочу записаться в Hola Bella: {услуга}, {день}, удобно {время}." onsubmit="return false">
+      <h2 class="s-widget__title">Запись онлайн</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Маникюр с укреплением гелем" data-price="2100" data-from="" data-min="" checked><span>Маникюр с укреплением гелем</span><b>2 100  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Наращивание ногтей, до 2 единиц" data-price="3700" data-from="" data-min=""><span>Наращивание ногтей, до 2 единиц</span><b>3 700  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Наращивание ногтей, 2-5 единиц" data-price="4300" data-from="" data-min=""><span>Наращивание ногтей, 2-5 единиц</span><b>4 300  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Наращивание ногтей, более 5 единиц" data-price="5400" data-from="" data-min=""><span>Наращивание ногтей, более 5 единиц</span><b>5 400  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Коррекция нарощенных ногтей, до 2 единиц" data-price="3300" data-from="" data-min=""><span>Коррекция нарощенных ногтей, до 2 единиц</span><b>3 300  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="5" data-name="Коррекция нарощенных ногтей, 2-5 единиц" data-price="3800" data-from="" data-min=""><span>Коррекция нарощенных ногтей, 2-5 единиц</span><b>3 800  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="6" data-name="Коррекция нарощенных ногтей, более 5 единиц" data-price="4700" data-from="" data-min=""><span>Коррекция нарощенных ногтей, более 5 единиц</span><b>4 700  руб.</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="7" data-name="Педикюр" data-price="2000" data-from="" data-min=""><span>Педикюр</span><b>2 000  руб.</b></label></div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="whatsapp" href="#">Записаться в WhatsApp</a>
+        
+      </div>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован - вставьте его в чат.</p>
+      
+    </form>
+    <figure class="s-door s-door--mobile"><img src="assets/hero.webp" alt="Зал студии Hola Bella: рабочие места с лампами, деревянные столы, белая кирпичная стена" loading="lazy" decoding="async"><figcaption class="s-door__q"><span class="s-door__mark" aria-hidden="true">«</span>Уже в третий раз пришла в этот салон, в салоне уютная обстановка, приветливый мастер, всегда предлагает чай или кофе.<small><span class="s-door__stars" aria-hidden="true">★★★★★</span> Олеся Я., 25 апреля 2026, отзыв на Яндекс.Картах</small></figcaption></figure></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Зал студии Hola Bella: рабочие места с лампами, деревянные столы, белая кирпичная стена" decoding="async" fetchpriority="high"></figure>
+  </section>
+  <div class="s-ya-top" id="otzyvy-top"><a class="s-ya-top__btn" href="https://yandex.ru/maps/org/hola_bella/37090735707/" target="_blank" rel="noopener"><span class="s-ya-top__stars" aria-hidden="true">★★★★★</span><b>4,3</b><span>8 отзывов на Яндекс.Картах · <u>читать отзывы</u></span></a></div>
+
+  
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Цены</h2><p>Цены с карточки студии на Яндекс.Картах - по данным карточки, давно не обновлялись. Точную стоимость уточняйте при записи.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Маникюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Маникюр с укреплением гелем<em>комбинированный, однотонное покрытие, выравнивание, укрепление гелем; цена может меняться от дизайна</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 100  руб.</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Наращивание ногтей</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Наращивание, до 2 единиц<em>цена зависит от длины</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 700  руб.</span></li>
+        <li class="s-board__row"><span class="s-board__name">Наращивание, 2-5 единиц<em>цена зависит от длины</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 300  руб.</span></li>
+        <li class="s-board__row"><span class="s-board__name">Наращивание, более 5 единиц<em>цена зависит от длины</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 400  руб.</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Коррекция нарощенных ногтей</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Коррекция, до 2 единиц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 300  руб.</span></li>
+        <li class="s-board__row"><span class="s-board__name">Коррекция, 2-5 единиц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 800  руб.</span></li>
+        <li class="s-board__row"><span class="s-board__name">Коррекция, более 5 единиц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 700  руб.</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Педикюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Педикюр<em>цена за педикюр пальчиков без покрытия; полный, только пальчики, с гель-лаком и без</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 000  руб.</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Цены взяты с карточки студии как есть, пометка Яндекса: давно не обновлялось.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как проходит визит</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Записываетесь в WhatsApp</h3><p>Выбираете услугу и удобное время, текст сообщения собирается сам - остаётся отправить его в чат студии.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Чай или кофе</h3><p>"Всегда предлагает чай или кофе", - пишет Олеся Я.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Уютно и чисто</h3><p>"Сам салон приятный, чисто и уютно", - из отзыва Дарьи Голышевой.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Аккуратная работа</h3><p>"Учли все пожелания, все выполнено аккуратно", - пишет Кристина Т.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">05</span><h3>Носка - месяц и дольше</h3><p>"Проносила полтора месяца, нигде покрытие не скололось, не отстало", - из отзыва на Картах.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/rabota1.webp" alt="Френч с переливающимся глиттером на длинных квадратных ногтях" loading="lazy" decoding="async"><figcaption>Френч с переливами</figcaption></figure><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/rabota2.webp" alt="Нежно-розовый маникюр на квадратных ногтях" loading="lazy" decoding="async"><figcaption>Нежно-розовый</figcaption></figure><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/rabota3.webp" alt="Молочный маникюр на длинных миндальных ногтях" loading="lazy" decoding="async"><figcaption>Молочный миндаль</figcaption></figure><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/rabota4.webp" alt="Розово-белое омбре на квадратных ногтях" loading="lazy" decoding="async"><figcaption>Розовое омбре</figcaption></figure><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/pedikyur.webp" alt="Педикюр с розовым рисунком" loading="lazy" decoding="async"><figcaption>Педикюр с рисунком</figcaption></figure><figure class="s-zoomable" tabindex="0" role="button" aria-label="Открыть фото крупно"><span class="s-zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><img class="" src="assets/rabota6.webp" alt="Розовый маникюр с перламутровым глиттером на длинных ногтях" loading="lazy" decoding="async"><figcaption>Розовый глиттер</figcaption></figure></section>
+  <section class="s-section s-pick s-reveal" id="ottenki">
+    <div class="s-pick__in">
+      <div class="s-pick__head">
+        <h2>Подберите оттенок и форму</h2>
+        <p class="s-pick__lead">Выберите цвет и форму - они попадут в текст сообщения для записи. Точный оттенок мастер подберёт по палитре студии.</p>
+        <a class="s-btn" href="#widget" data-pick-go>Записаться с этим оттенком</a>
+      </div>
+      <div class="s-pick__card">
+        <p class="s-pick__now"><span>Оттенок: <b data-now-shade>Красный</b></span><span>Форма: <b data-now-shape>овал</b></span></p>
+        
+        <div class="s-nails"><svg viewBox="0 -16 60 160" aria-hidden="true"><defs><linearGradient id="shine0" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="52" y2="12"><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".47" stop-color="#fff" stop-opacity=".62"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0; -60 0; 60 0; 60 0" keyTimes="0; .72; .88; 1" calcMode="spline" keySplines="0 0 1 1; .42 0 .58 1; 0 0 1 1" dur="7s" begin="1.20s" repeatCount="indefinite"/></linearGradient><clipPath id="brush0"><rect x="-10" y="106" width="80" height="0"/></clipPath></defs><path class="plate" d=""/><path class="plate plate2" d="" clip-path="url(#brush0)"/><path class="gloss" d="" fill="#fff" opacity=".35"/><path class="shine" d="" fill="url(#shine0)"/><line x1="30" y1="106" x2="30" y2="150" stroke="#cbc1b7" stroke-width="3" stroke-linecap="round"/></svg><svg viewBox="0 -16 60 160" aria-hidden="true"><defs><linearGradient id="shine1" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="52" y2="12"><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".47" stop-color="#fff" stop-opacity=".62"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0; -60 0; 60 0; 60 0" keyTimes="0; .72; .88; 1" calcMode="spline" keySplines="0 0 1 1; .42 0 .58 1; 0 0 1 1" dur="7s" begin="1.28s" repeatCount="indefinite"/></linearGradient><clipPath id="brush1"><rect x="-10" y="106" width="80" height="0"/></clipPath></defs><path class="plate" d=""/><path class="plate plate2" d="" clip-path="url(#brush1)"/><path class="gloss" d="" fill="#fff" opacity=".35"/><path class="shine" d="" fill="url(#shine1)"/><line x1="30" y1="106" x2="30" y2="150" stroke="#cbc1b7" stroke-width="3" stroke-linecap="round"/></svg><svg viewBox="0 -16 60 160" aria-hidden="true"><defs><linearGradient id="shine2" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="52" y2="12"><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".47" stop-color="#fff" stop-opacity=".62"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0; -60 0; 60 0; 60 0" keyTimes="0; .72; .88; 1" calcMode="spline" keySplines="0 0 1 1; .42 0 .58 1; 0 0 1 1" dur="7s" begin="1.36s" repeatCount="indefinite"/></linearGradient><clipPath id="brush2"><rect x="-10" y="106" width="80" height="0"/></clipPath></defs><path class="plate" d=""/><path class="plate plate2" d="" clip-path="url(#brush2)"/><path class="gloss" d="" fill="#fff" opacity=".35"/><path class="shine" d="" fill="url(#shine2)"/><line x1="30" y1="106" x2="30" y2="150" stroke="#cbc1b7" stroke-width="3" stroke-linecap="round"/></svg><svg viewBox="0 -16 60 160" aria-hidden="true"><defs><linearGradient id="shine3" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="52" y2="12"><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".47" stop-color="#fff" stop-opacity=".62"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0; -60 0; 60 0; 60 0" keyTimes="0; .72; .88; 1" calcMode="spline" keySplines="0 0 1 1; .42 0 .58 1; 0 0 1 1" dur="7s" begin="1.44s" repeatCount="indefinite"/></linearGradient><clipPath id="brush3"><rect x="-10" y="106" width="80" height="0"/></clipPath></defs><path class="plate" d=""/><path class="plate plate2" d="" clip-path="url(#brush3)"/><path class="gloss" d="" fill="#fff" opacity=".35"/><path class="shine" d="" fill="url(#shine3)"/><line x1="30" y1="106" x2="30" y2="150" stroke="#cbc1b7" stroke-width="3" stroke-linecap="round"/></svg><svg viewBox="0 -16 60 160" aria-hidden="true"><defs><linearGradient id="shine4" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="52" y2="12"><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".47" stop-color="#fff" stop-opacity=".62"/><stop offset=".66" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-60 0; -60 0; 60 0; 60 0" keyTimes="0; .72; .88; 1" calcMode="spline" keySplines="0 0 1 1; .42 0 .58 1; 0 0 1 1" dur="7s" begin="1.52s" repeatCount="indefinite"/></linearGradient><clipPath id="brush4"><rect x="-10" y="106" width="80" height="0"/></clipPath></defs><path class="plate" d=""/><path class="plate plate2" d="" clip-path="url(#brush4)"/><path class="gloss" d="" fill="#fff" opacity=".35"/><path class="shine" d="" fill="url(#shine4)"/><line x1="30" y1="106" x2="30" y2="150" stroke="#cbc1b7" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="s-swatches" role="group" aria-label="Оттенок"><button class="s-swatch" type="button" style="background:#f0e4dd" data-name="Молочный" data-hex="#f0e4dd" aria-pressed="false" aria-label="Молочный" title="Молочный"></button><button class="s-swatch" type="button" style="background:#d8a595" data-name="Нюд" data-hex="#d8a595" aria-pressed="false" aria-label="Нюд" title="Нюд"></button><button class="s-swatch" type="button" style="background:#e88aa6" data-name="Розовый" data-hex="#e88aa6" aria-pressed="false" aria-label="Розовый" title="Розовый"></button><button class="s-swatch" type="button" style="background:#b79ac4" data-name="Лиловый" data-hex="#b79ac4" aria-pressed="false" aria-label="Лиловый" title="Лиловый"></button><button class="s-swatch" type="button" style="background:#9aa0a3" data-name="Серый" data-hex="#9aa0a3" aria-pressed="false" aria-label="Серый" title="Серый"></button><button class="s-swatch" type="button" style="background:#b3242f" data-name="Красный" data-hex="#b3242f" aria-pressed="true" aria-label="Красный" title="Красный"></button><button class="s-swatch" type="button" style="background:#5a3a2e" data-name="Шоколад" data-hex="#5a3a2e" aria-pressed="false" aria-label="Шоколад" title="Шоколад"></button><button class="s-swatch" type="button" style="background:#221d20" data-name="Чёрный" data-hex="#221d20" aria-pressed="false" aria-label="Чёрный" title="Чёрный"></button></div>
+        <div class="s-shapes" role="group" aria-label="Форма"><button class="s-shape" type="button" data-shape="Овал" aria-pressed="true">Овал</button><button class="s-shape" type="button" data-shape="Миндаль" aria-pressed="false">Миндаль</button><button class="s-shape" type="button" data-shape="Квадрат" aria-pressed="false">Квадрат</button><button class="s-shape" type="button" data-shape="Стилет" aria-pressed="false">Стилет</button></div>
+        <a class="s-btn s-pick__go-m" href="#widget" data-pick-go>Записаться с этим оттенком</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Удобно прийти</h2></header>
+    <ul class="s-promises">
+      <li><h3>У метро Речной вокзал</h3><p>Новосибирск, Большевистская улица, 35, этаж 10, офис 1004.</p></li>
+      <li><h3>Написать или позвонить</h3><p>WhatsApp или телефон +7 (923) 130-49-43.</p></li>
+      <li><h3>Чай или кофе</h3><p>Гости пишут, что мастер всегда предлагает чай или кофе.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,3</span><span class="s-reviews__stars" style="--r: 4.3" aria-label="рейтинг 4,3 из 5"></span><span class="s-reviews__count">8 отзывов</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/hola_bella/37090735707/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Уже в третий раз пришла в этот салон, в салоне уютная обстановка, приветливый мастер, всегда предлагает чай или кофе. Первый раз сделала маникюр в феврале, проносила полтора месяца, нигде покрытие не скололось, не отстало, хотя раньше делала у разных мастеров в других салонах, держался максимум 3 недели. Мастер знает свое дело!»</blockquote><p class="s-reviews__who">Олеся Я. · 25 апреля 2026</p></li>
+      <li><blockquote>«Впервые посетила студию по рекомендации подруги и осталась в восторге. Здесь очень уютно. Сразу чувствуется забота о комфорте клиентов. Мастера очень дружелюбные и приветливые. Процедура прошла быстро и безболезненно. Ногти выглядят идеально.»</blockquote><p class="s-reviews__who">Александра Сильченко · 5 сентября 2025</p></li>
+      <li><blockquote>«Была проездом в городе, посоветовали этот салон. Качество работы порадовало, мастер работал быстро и профессионально. Сам салон приятный, чисто и уютно. Спасибо, буду рекомендовать.»</blockquote><p class="s-reviews__who">Дарья Голышева · 7 сентября 2025</p></li>
+    </ul>
+    <div class="s-ya-more">
+      <a class="s-ya-more__btn" href="https://yandex.ru/maps/org/hola_bella/37090735707/" target="_blank" rel="noopener"><span class="s-ya-more__stars" aria-hidden="true">★★★★★</span><b>4,3</b><span>8 отзывов · читать все отзывы на Яндекс.Картах</span></a>
+      <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+    </div>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Сколько стоит наращивание?</summary><p>По данным карточки: до 2 единиц - 3 700 руб., 2-5 единиц - 4 300 руб., более 5 единиц - 5 400 руб.. Цена зависит от длины. Цены давно не обновлялись.</p></details><details><summary>Сколько стоит коррекция?</summary><p>По данным карточки: до 2 единиц - 3 300 руб., 2-5 единиц - 3 800 руб., более 5 единиц - 4 700 руб..</p></details><details><summary>Сколько стоит маникюр с укреплением гелем?</summary><p>2 100 руб. по данным карточки: комбинированный, однотонное покрытие, выравнивание, укрепление гелем. Цена может меняться от дизайна.</p></details><details><summary>Как записаться?</summary><p>Кнопкой на этой странице: выберите услугу и удобное время, текст сообщения соберётся сам, останется отправить его в WhatsApp. Или позвоните по телефону +7 (923) 130-49-43.</p></details><details><summary>Как найти студию?</summary><p>Новосибирск, Большевистская улица, 35, этаж 10, офис 1004. Метро Речной вокзал.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Записаться в WhatsApp</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>Большевистская улица, 35, этаж 10, офис 1004 (метро Речной вокзал), Новосибирск</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79231304943">+7 (923) 130-49-43</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="https://wa.me/message/LPOQX4JGIE7ND1" target="_blank" rel="noopener">Записаться в WhatsApp</a>
+        <a class="s-btn s-btn--ghost" href="tel:+79231304943">Позвонить</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Hola Bella · Новосибирск</p><p>Маникюр, наращивание ногтей, коррекция, педикюр</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Выбрать время</a><a class="s-btn s-btn--ghost" href="tel:+79231304943">Позвонить</a></nav>
+<script src="style.js" defer></script>
+<script>
+(() => {
+  const $ = (s) => [...document.querySelectorAll(s)];
+  const SHAPES = {
+    "Овал": "M8 92 V40 C8 14 18 2 30 2 C42 2 52 14 52 40 V92 Q52 104 30 104 Q8 104 8 92 Z",
+    "Миндаль": "M8 92 V48 C8 26 20 8 30 0 C40 8 52 26 52 48 V92 Q52 104 30 104 Q8 104 8 92 Z",
+    "Квадрат": "M8 92 V12 Q8 4 16 4 H44 Q52 4 52 12 V92 Q52 104 30 104 Q8 104 8 92 Z",
+    "Стилет": "M8 92 V56 C8 34 22 14 30 -14 C38 14 52 34 52 56 V92 Q52 104 30 104 Q8 104 8 92 Z"
+  };
+  const nails = $(".s-nails svg"); if (!nails.length) return;
+  const pick = {}, nowShade = document.querySelector("[data-now-shade]"), nowShape = document.querySelector("[data-now-shape]");
+  const brushTo = (n, i, p, p2, fill) => {
+    const r = n.querySelector("clipPath rect"), tok = (n._tok = (n._tok || 0) + 1);
+    p2.style.fill = fill;
+    const t0 = performance.now() + i * 60, dur = 650;
+    const step = (now) => {
+      if (n._tok !== tok) return;
+      const k = Math.min(1, Math.max(0, (now - t0) / dur)), e = k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2, hh = 128 * e;
+      r.setAttribute("y", 106 - hh); r.setAttribute("height", hh);
+      if (k < 1) requestAnimationFrame(step); else { p.style.fill = fill; r.setAttribute("height", 0); r.setAttribute("y", 106); }
+    };
+    requestAnimationFrame(step);
+  };
+  const paint = (brush) => {
+    nails.forEach((n, i) => {
+      const [p, p2] = n.querySelectorAll(".plate");
+      p.setAttribute("d", SHAPES[pick.shape]); p2.setAttribute("d", SHAPES[pick.shape]);
+      if (brush) brushTo(n, i, p, p2, pick.hex); else p.style.fill = pick.hex;
+      n.querySelector(".shine").setAttribute("d", SHAPES[pick.shape]);
+      n.querySelector(".gloss").setAttribute("d", pick.shape === "Квадрат" ? "M16 16 Q16 10 22 10 L22 58 Q16 58 16 52 Z" : "M17 46 C17 30 22 20 26 16 L24 60 Q17 60 17 54 Z");
+    });
+    nowShade.textContent = pick.shade; nowShape.textContent = pick.shape.toLowerCase();
+    sync();
+  };
+  // выбор - в сообщение формы записи (style.js пересчитывает текст по событию change)
+  const form = document.querySelector("[data-s-booking]"), base = form ? form.dataset.message : "";
+  let withShade = false;
+  const sync = () => {
+    if (!form || !withShade) return;
+    form.dataset.message = base.replace(/\.$/, ". Оттенок - " + pick.shade.toLowerCase() + ", форма - " + pick.shape.toLowerCase() + ".");
+    form.dispatchEvent(new Event("change", { bubbles: true }));
+  };
+  $(".s-swatch").forEach((b) => b.addEventListener("click", () => {
+    $(".s-swatch").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    pick.shade = b.dataset.name; pick.hex = b.dataset.hex; paint(true);
+  }));
+  $(".s-shape").forEach((b) => b.addEventListener("click", () => {
+    $(".s-shape").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    pick.shape = b.dataset.shape; paint();
+  }));
+  $("[data-pick-go]").forEach((a) => a.addEventListener("click", () => { withShade = true; sync(); }));
+  const fan = document.querySelector(".s-nails");
+  if ("IntersectionObserver" in window) {
+    fan.classList.add("pre");
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { setTimeout(() => fan.classList.remove("pre"), 150); io.disconnect(); } }, { threshold: .4 });
+    io.observe(fan);
+  }
+  const b0 = document.querySelector(".s-swatch[aria-pressed=true]"), f0 = document.querySelector(".s-shape[aria-pressed=true]");
+  pick.shade = b0.dataset.name; pick.hex = b0.dataset.hex; pick.shape = f0.dataset.shape; paint();
+})();
+</script>
+<dialog class="s-lb" aria-label="Фото крупно"><div class="s-lb__in"><div class="s-lb__frame"><img class="s-lb__img" alt=""><p class="s-lb__cap"></p></div></div><button class="s-lb__x" type="button" aria-label="Закрыть">×</button><button class="s-lb__prev" type="button" aria-label="Предыдущее фото">‹</button><button class="s-lb__next" type="button" aria-label="Следующее фото">›</button></dialog>
+<script>
+(() => {
+  const figs = [...document.querySelectorAll(".s-zoomable")], lb = document.querySelector(".s-lb");
+  if (!figs.length || !lb || !lb.showModal) return;
+  const fr = lb.querySelector(".s-lb__frame"), im = lb.querySelector(".s-lb__img"), cap = lb.querySelector(".s-lb__cap");
+  const touch = matchMedia("(hover: none)").matches;
+  let i = 0;
+  const unzoom = () => fr.classList.remove("is-zoom");
+  const aim = (x, y) => { const r = fr.getBoundingClientRect(); im.style.transformOrigin = Math.min(100, Math.max(0, (x - r.left) / r.width * 100)) + "% " + Math.min(100, Math.max(0, (y - r.top) / r.height * 100)) + "%"; };
+  const show = (n) => { unzoom(); i = (n + figs.length) % figs.length; const f = figs[i], src = f.querySelector("img"); im.src = src.src; im.alt = src.alt; cap.innerHTML = ""; cap.append((f.querySelector("figcaption") || {}).textContent || ""); const s = document.createElement("small"); s.textContent = touch ? "Нажмите на фото, чтобы приблизить" : "Нажмите на фото, чтобы приблизить, и ведите мышкой"; cap.append(s); };
+  figs.forEach((f, n) => { const open = () => { show(n); lb.showModal(); }; f.addEventListener("click", open); f.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } }); });
+  fr.addEventListener("click", (e) => { e.stopPropagation(); aim(e.clientX, e.clientY); fr.classList.toggle("is-zoom"); });
+  fr.addEventListener("mousemove", (e) => { if (fr.classList.contains("is-zoom")) aim(e.clientX, e.clientY); });
+  lb.querySelector(".s-lb__x").onclick = () => lb.close();
+  lb.querySelector(".s-lb__prev").onclick = () => show(i - 1);
+  lb.querySelector(".s-lb__next").onclick = () => show(i + 1);
+  lb.addEventListener("close", unzoom);
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target.classList.contains("s-lb__in")) lb.close(); });
+  lb.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); });
+  let x0 = null;
+  lb.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchmove", (e) => { if (fr.classList.contains("is-zoom")) { e.preventDefault(); aim(e.touches[0].clientX, e.touches[0].clientY); } }, { passive: false });
+  lb.addEventListener("touchend", (e) => { if (x0 === null || fr.classList.contains("is-zoom")) { x0 = null; return; } const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+})();
+</script>
+<script>
+(() => {
+  const WA = "https://wa.me/message/LPOQX4JGIE7ND1";
+  document.addEventListener("click", async (e) => {
+    const a = e.target.closest("[data-s-msg=whatsapp]"); if (!a) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    const t = (document.querySelector("[data-s-bubble]") || {}).textContent || "";
+    try { await navigator.clipboard.writeText(t); } catch (_) {}
+    const note = document.querySelector("[data-s-copied]");
+    if (note) { note.hidden = false; setTimeout(() => (note.hidden = true), 5000); }
+    window.open(WA, "_blank", "noopener");
+  }, true);
+})();
+</script>
+</body>
+</html>
